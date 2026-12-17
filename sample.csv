@@ -1,0 +1,7 @@
+asset,seconds,alarm
+PCS-01,0,
+PCS-01,10,
+PCS-02,0,
+PCS-02,20,
+PCS-01,60,DC_LINK_WARN
+PCS-02,50,
